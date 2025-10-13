@@ -16,7 +16,7 @@
     ```
 3. وابستگی ها رو نصب کن:
     ```bash
-    pip install requests beautifulsoup4
+    pip install -r requirements.txt
     ```
 ## استفاده
 1. بعد از نصب وابستگی ها فایل اصلی پروژه رو اجرا کن:
